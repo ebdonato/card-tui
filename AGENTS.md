@@ -183,9 +183,9 @@ card-tui/
 │   ├── fonts/            # Source Sans 3 (OFL), embedded in the PDFs
 │   └── icons/            # Tabler Icons (MIT) used for the contact line
 ├── assets/
-│   ├── cv-eduardo-donato-en.pdf     # Generated English PDF (created by npm run build)
-│   ├── cv-eduardo-donato-pt.pdf     # Generated Portuguese PDF (created by npm run build)
-│   └── cv-eduardo-donato-es.pdf     # Generated Spanish PDF (created by npm run build)
+│   ├── cv-eduardo-donato-en.pdf     # Generated English PDF (gitignored, created by npm run build)
+│   ├── cv-eduardo-donato-pt.pdf     # Generated Portuguese PDF (gitignored, created by npm run build)
+│   └── cv-eduardo-donato-es.pdf     # Generated Spanish PDF (gitignored, created by npm run build)
 ├── build-cv.js           # PDF generation script (generates all languages)
 ├── package.json          # Package configuration
 ├── eslint.config.js      # ESLint flat configuration

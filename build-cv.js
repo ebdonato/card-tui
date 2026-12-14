@@ -17,6 +17,8 @@ console.log('🔄 Generating PDFs for all languages...\n')
  * @returns {void}
  */
 function generateAllPdfs() {
+    fs.mkdirSync(path.resolve('assets'), { recursive: true })
+
     const compiler = NodeCompiler.create({
         workspace: WORKSPACE_PATH,
         fontArgs: [{ fontPaths: [FONTS_PATH] }],
